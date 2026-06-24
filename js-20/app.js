@@ -1,0 +1,9 @@
+//Proyecto Integrador Corto- Ejercicio 20
+fetch("https://jsonplaceholder.typicode.com/users")
+    .then(respuesta => respuesta.json())
+    .then(usuarios => {
+        usuarios.forEach(usuario => {
+            console.log(usuario.name);
+        });
+    })
+    .catch(error => console.log(error));
